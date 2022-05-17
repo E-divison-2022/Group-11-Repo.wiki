@@ -5,3 +5,5 @@
 |-----|----|------|-------|-----|
 |1|SUMIT CHOUGALA|Computer Science|Playing Video Games|<img src="https://user-images.githubusercontent.com/105476323/168779416-84076383-eb01-4096-a1c1-2052a59c2427.jpeg" width=150 height=200>|
 |2|Siddu|EC|Playing Games|<img src="https://user-images.githubusercontent.com/105476575/168466920-e0e15c7d-4abb-4658-94f3-6a0547bdd2d0.JPG" width=150 height=200>|
+|3|SHWETA MASALI|EC|Dancing|<img src="https://user-images.githubusercontent.com/105476336/168782578-32d4f17b-6a94-4652-807e-ab83d2e7c42e.jpeg" width=150 height=200>|
+
