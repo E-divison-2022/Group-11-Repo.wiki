@@ -42,7 +42,7 @@ Table number 4-Identified Constraints
 |3|The machine should work for minimum of 2hours continuously.|
 |4|The machine should work atleast 4-5 times.|
 |5|The cost of machine should be within RS 4000.|
-###Problem Definition version 1.2
+### Problem Definition version 1.2
 Design a semi-automatic machine which collects the toys which are spread over the room,it should be portable and user friendly,dimension of machine 1.5ft*1.5ft,work for minimum of 2 hours continuosly,works atleast 4-5times,and cost of the machine should be within RS 4000.
  
 
