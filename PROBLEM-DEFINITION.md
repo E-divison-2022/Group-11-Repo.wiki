@@ -1,6 +1,7 @@
 ### Need Statement:
 Kinder-garden wants a bot to collect all that are spread over the room.
-1.1 Question and Answer:
+## 1.1 Question and Answer:
+Table No 1: Questions and Answers.
 |Sl.NO|Question |Answer|Objective/Function/Constraints|
 |-----|---------|------|------------------------------|
 |1|Should the Machine be Automatic or  Semi-automatic? |The machine should be Semi-autiomatic..|Objective|
@@ -14,8 +15,24 @@ Kinder-garden wants a bot to collect all that are spread over the room.
 |9|What should the cost of the machine?|It should not exceed 4k.|Constraint|
 |10|What should be the maximum weight to be carried by the machine?|The machine should carry around 0.5kg to 1kg.|Constraint|
 |11|Do you want machine to be controlled by moblie or remote?|The machine should work on both remote and on mobile|Constraint|
-##  Basic survey and reqiurements
-Table 2 : Observation
+##  1.2 Basic survey and reqiurements
+Table No 2: Obervation.
+|Sl.No|Observation|Requirments|
+|-----|-----------|-----------|
+|1|Weight of Machine.|It should be easy to carry.|
+|2|Number of opertion on one full charge.|The Machine should work atleast 4-5 times.|
+|3|Cost|Machine should be bulit with minimum budget.|
+|4|Materials to be used.|Materials used to bulit must be light weight.|
+
+## 1.3 Identifying Client's Objective:
+Table No 3: Objective Identified.
+|Sl.NO|Objectives|
+|-----|----------|
+|1|The Machine should be semi-automatic.|
+|2|The Machine should be portable.|
+|3|The Machine should be user friendly.|
+### Problem definition version 1.1
+Design a semi-automatic machine which collects the toys which are spread over the room,it should be portable and user friendly. 
+
+  
  
-
-
