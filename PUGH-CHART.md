@@ -1,5 +1,5 @@
 # 3.Concept selection
-## A. Objectives with weightages are:
+## 3.1. Objectives with weightages are:
  |SI.NO|DESIGN OBJECTIVES|WEIGHT|
  |-----|-----------------|------|
  |1|Safety||
@@ -7,7 +7,7 @@
  |3|Portability||
  |4|Standard parts||
  |5|Cost||
- ## B. Pugh Chart
+ ## 3.2. Pugh Chart
    |Design objectives |Points| Concept 1|Concept2|Concept 3|Concept 4|
    |------------------|------|----------|--------|---------|---------|
    |Safety||||||
@@ -18,3 +18,4 @@
    |Score(+)||||||
    |Score(-)||||||
    |Total|||||||
+
