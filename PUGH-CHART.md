@@ -10,11 +10,11 @@
  ## 3.2. Pugh Chart
    |Design objectives |Points| Concept 1|Concept2|Concept 3|Concept 4|
    |------------------|------|----------|--------|---------|---------|
-   |Safety||||||
-   |Ease of use|||||||
-   |Portability|||||||
-   |Use of standard parts||||||
-   |Cost||||||
+   |Safety||||Datum||
+   |Ease of use||||Datum||
+   |Portability||||Datum||
+   |Use of standard parts||||Datum||
+   |Cost||||Datum||
    |Score(+)||||||
    |Score(-)||||||
    |Total|||||||
