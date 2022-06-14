@@ -22,7 +22,7 @@ Cost | 3
 
 ## 3.3.Concept Selection
 
-<img src="https://user-images.githubusercontent.com/105476323/173527386-f6a15fe7-2dd6-499e-8d67-a067d85da04a.jpeg" width=500 height=400>
+<img src="https://user-images.githubusercontent.com/105476575/173406785-e5c3213a-caa4-4e1b-af89-10ee59d54b68.jpeg" width=500 height=400>
 
 
  
