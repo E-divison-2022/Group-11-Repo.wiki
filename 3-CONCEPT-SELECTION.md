@@ -20,4 +20,9 @@ Cost | 3
 |Score (-) |   | -16 | -13 | | -11|
 |Total |   | -1 | 5|  | 9|
 
+## 3.3.Concept Selection
+
+<img src="https://user-images.githubusercontent.com/105476575/173510340-54fa39f7-dc72-463f-9f66-7733e435f51b.jpeg" width=500 height=400>
+
+
  
