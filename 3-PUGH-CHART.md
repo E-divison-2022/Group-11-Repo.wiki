@@ -1,23 +1,25 @@
 # 3.Concept selection
 ## 3.1. Objectives with weightages are:
- |SI.NO|DESIGN OBJECTIVES|WEIGHT|
- |-----|-----------------|------|
- |1|Safety|6|
- |2|Ease of use|9|
- |3|Portability|8|
- |4|Standard parts|4|
- |5|Cost|4|
+Objectives | Weights
+-- | --
+Safety | 8
+Ease of use | 8
+Portability | 7
+Use of standard parts | 5
+Cost | 3
+
  ## 3.2. Pugh Chart
-   |Design objectives |Points| Concept 1|Concept2|Concept 3|Concept 4|
-   |------------------|------|----------|--------|---------|---------|
-   |Safety|6|+||Datum||
-   |Ease of use|9|-||Datum||
-   |Portability|8|+||Datum||
-   |Use of standard parts|4|-||Datum||
-   |Cost|4|-||Datum||
-   |Score(+)||14||||
-   |Score(-)||-17||||
-   |Total||-3|||||
+Design   Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
+-- | -- | -- | -- | -- | --
+Safety | 8 | + | + | Datum | +
+Ease of use | 8 | - | + | Datum | -
+Portability | 7 | + | + | Datum | +
+Use of   standard parts | 5 | - | - | Datum| +
+Cost | 3 | - | - | Datum | -
+Score(+) |   | 2 | 3 | 4 | 3
+Score (-) |   | 3 | 2 | 1 | 2
+Total |   | 5 | 5 | 5 | 5
+
  # 3.3 Justification For Score Given
 |Concept No |Design Objectives| Score Allocated |Justification For Scores|
 |----------|-----------------|-----------------|------------------------|
