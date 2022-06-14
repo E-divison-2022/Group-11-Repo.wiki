@@ -20,27 +20,4 @@ Cost | 3
 |Score (-) |   | -16 | -13 | | -11|
 |Total |   | -1 | 5|  | 9|
 
- # 3.3 Justification For Score Given
-|Concept No |Design Objectives| Score Allocated |Justification For Scores|
-|----------|-----------------|-----------------|------------------------|
-|1|Safety||||
-||Ease Of Use||||
-||Portability||||
-||Use Of Standard Parts|||||
-||Cost|||||
-|2|Safety||||
-||Ease Of Use||||
-||Portability||||
-||Use Of Standard Parts|||||
-||Cost|||||
-|3|Safety||||
-||Ease Of Use||||
-||Portability||||
-||Use Of Standard Parts|||||
-||Cost|||||
-|4|Safety||||
-||Ease Of Use||||
-||Portability||||
-||Use Of Standard Parts|||||
-||Cost|||||
-
+ 
