@@ -16,9 +16,9 @@ Ease of use | 8 | - | + | Datum | -
 Portability | 7 | + | + | Datum | +
 Use of   standard parts | 5 | - | - | Datum| +
 Cost | 3 | - | - | Datum | -
-Score(+) |   | 2 | 3 | 4 | 3
-Score (-) |   | 3 | 2 | 1 | 2
-Total |   | 5 | 5 | 5 | 5
+Score(+) |   | 2 | 3 |  | 3
+Score (-) |   | 3 | 2 | | 2
+Total |   | -1 | 1|  | 1
 
  # 3.3 Justification For Score Given
 |Concept No |Design Objectives| Score Allocated |Justification For Scores|
