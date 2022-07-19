@@ -24,7 +24,19 @@ Volume=V3=l*b*h
 
  Density=7.85g/cm^3
 
- Total Volume=V1+V2+V3
+### Total Volume=V1+V2+V3
 
-             =12.064+5.152+2.60= 19.816cm^3.
+             =12.064+5.152+2.60= 19.816cm^3.  
+ 
+  Mass=density*volume
+            =7.85*19.816=155.55g
+ Four Wheels
+    mass of the wheel=4*0.018*10^3
+                     =0.072*10^3=72g.
+
+ mass of two motor=300*2=600g.
+
+ ### Total Mass= 155.55+72+600= 827.55g
+                            = 0.82kg.
+
 
