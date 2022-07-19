@@ -21,7 +21,10 @@ Volume=V2=l*b*h
 Volume=V3=l*b*h
 
           6.2*4.2*0.1= 2.60cm^3.
+
  Density=7.85g/cm^3
+
  Total Volume=V1+V2+V3
+
              =12.064+5.152+2.60= 19.816cm^3.
 
