@@ -36,7 +36,6 @@ Volume=V3=l*b*h
 
  mass of two motor=300*2=600g.
 
- ### Total Mass= 155.55+72+600= 827.55g
-                            = 0.82kg.
+ ### Total Mass= 155.55+72+600= 827.55g = 0.82kg.
 
 
