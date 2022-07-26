@@ -1,11 +1,11 @@
 # CALCULATION
 ### DIMENSION OF ROBOT BASE:
- l=26cm.
+ l=30cm.
 
- b=20cm.
+ b=24cm.
 
  h=5cm.
 
 Volume=V1=l*b*h
 
-         =26*20*5 = 2600cm^3.
+         =30*24*5 = 3600cm^3.
