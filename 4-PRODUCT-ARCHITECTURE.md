@@ -1,4 +1,4 @@
-# 4. PRODECT ARCHITECTURE
+# 4. PRODUCT ARCHITECTURE
  ## 4.1 Subsystem List
 |SI NO |Subsystem |
 |------|----------|
