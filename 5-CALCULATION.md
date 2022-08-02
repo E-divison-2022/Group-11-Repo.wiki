@@ -9,6 +9,41 @@
 Volume=V1 = l*b*h
 
           = 30*24*5 = 3600cm^3.
+Mass(M1)  = density*volume
+
+          = 1.19*3600
+
+        M1  = 4284g
+
+### Mass of wheels
+
+Volume      = pi*r^2*h
+
+            = pi*3.3^2*2.1
+
+            = 71.85cm^3
+
+Mass        = density*volume
+
+            = 0.92*71.85
+
+            = 66.10g
+
+Mass of 2 wheels(M2) = 2* 66.10
+
+                 M2  = 132.2g
+
+                   
+
+           
+
+ 
+
+            
+
+           
+
+    
 
                    
             .    
