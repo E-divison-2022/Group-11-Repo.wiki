@@ -1,5 +1,5 @@
 # CALCULATION
-### DIMENSION OF ROBOT BASE:
+### DIMENSION OF MAIN BORD
  l=30cm.
 
  b=24cm.
@@ -15,7 +15,7 @@ Mass(M1)  = density*volume
 
         M1  = 4284g
 
-### Mass of wheels
+### MASS OF WHEELS
 
 Volume      = pi*r^2*h
 
@@ -27,11 +27,55 @@ Mass        = density*volume
 
             = 0.92*71.85
 
-            = 66.10g
+        M1    = 66.10g
 
 Mass of 4 wheels(M2) = 4* 66.10
 
                  M2  = 264.4g
+
+Mass of two motor(M3) = 170 * 2
+                   M3 = 340g
+
+    mass of toys(M4)  = 10g
+
+ Mass of the robot arm(M5)  = 400g
+
+Total mass = M1+M2+M3+M4+M5
+           = 66.10+264.4+340+10+400
+         M =1080.5g
+
+Mass of each motor = 1080.5/2 = 540.25g
+
+                              = 0.54kg
+
+FOS = 1.5
+
+FORCE(F) = FOS * M * g  
+       
+  = 1.5 * 0.54 * 9.81
+        
+ = 7.94 N
+
+ Torque(T) = F*r
+         
+ = 7.94 * 0.05
+       
+   = 0.397Nm
+
+So we choosed 60 rpm.
+
+## Servo(linkage)
+total load = mass of toy + mass of gripper + mass of servo
+           = 10+ 20+10
+          = 40g = 0.04kg
+  FORCE(F) = FOS * m * g
+           = 1.5 * 0.04 * 9.81 =0.058N
+
+TORQUE(T) = F*r
+          = 0.058 * 0.09 = 0.0052 Nm
+
+
+                 
 
                    
 
