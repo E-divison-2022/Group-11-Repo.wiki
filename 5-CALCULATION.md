@@ -41,26 +41,26 @@ Mass of two motor(M3) = 170 * 2
  Mass of the robot arm(M5)  = 400g
 
 Total mass = M1+M2+M3+M4+M5
-           = 66.10+264.4+340+10+400
-         M =1080.5g
+           = 4284+264.4+340+10+400
+         M =5298.4g
 
-Mass of each motor = 1080.5/2 = 540.25g
+Mass of each motor = 5298.4/2 = 2649g
 
-                              = 0.54kg
+                              = 2.649kg
 
 FOS = 1.5
 
 FORCE(F) = FOS * M * g  
        
-  = 1.5 * 0.54 * 9.81
+  = 1.5 * 2.649 * 9.81
         
- = 7.94 N
+ = 38.98 N
 
  Torque(T) = F*r
          
- = 7.94 * 0.05
+ = 38.98 * 0.05
        
-   = 0.397Nm
+   = 1.949Nm
 
 So we choosed 60 rpm.
 
