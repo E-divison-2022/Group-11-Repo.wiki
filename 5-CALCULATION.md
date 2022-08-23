@@ -60,7 +60,7 @@ FORCE(F) = FOS * M * g
          
  = 38.98 * 0.05
        
-   = 1.949Nm
+   = 1.949kgcm
 
 So we choosed 60 rpm.
 
@@ -72,7 +72,7 @@ total load = mass of toy + mass of gripper + mass of servo
            = 1.5 * 0.04 * 9.81 =0.058N
 
 TORQUE(T) = F*r
-          = 0.058 * 0.09 = 0.0052 Nm
+          = 0.058 * 0.09 = 0.0052 kgcm
 
 
                  
