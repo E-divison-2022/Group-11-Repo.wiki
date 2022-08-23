@@ -9,27 +9,27 @@
  ## 4.2 Interaction Details
 |Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4|
 |------------| ----------- |------------ |------------|
-|Spatial | Yes | No | No|
-|Data | Yes | No | No|
-|Material | Yes | No | No|
+|Spatial | √ | X | X|
+|Data | √ | X | X|
+|Material | √| X | X|
 
 |Subsystem 2 | Subsystem 1 | Subsystem 3 | Subsystem 4|
 |------------|-------------|-------------|------------|
-|Spatial | Yes | Yes | No|
-|Data | Yes | No | No|
-|Material | Yes | No | No|
+|Spatial | √| √ | X|
+|Data | √ | X | X|
+|Material | √ | X | X|
 
 |Subsystem 3 | Subsystem 1 | Subsystem 2 | Subsystem 4|
 |------------| ------------|-------------|------------|
-|Spatial | No | Yes | Yes|
-|Data | No | Yes | No|
-|Material | No | Yes | Yes|
+|Spatial | No | √ | √|
+|Data | X | √ | X|
+|Material | X | √ | √|
 
 |Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3|
 |------------|-------------|-------------|------------|
-|Spatial | No | No | Yes|
-|Data | No | Yes | Yes|
-|Material | No | No | Yes|
+|Spatial | X| X | √|
+|Data | X | √ | √|
+|Material | X | X | √|
 
 
 
