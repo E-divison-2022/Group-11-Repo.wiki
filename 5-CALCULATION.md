@@ -27,7 +27,7 @@ Mass        = density*volume
 
             = 0.92*71.85
 
-        M1    = 66.10g
+            = 66.10g
 
 Mass of 4 wheels(M2) = 4* 66.10
 
