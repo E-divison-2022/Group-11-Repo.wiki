@@ -60,7 +60,7 @@ FORCE(F) = FOS * M * g
          
  = 38.98 * 0.05
        
-   = 1.949kgcm
+   = 1.949 kgcm
 
 So we choosed 60 rpm.
 
