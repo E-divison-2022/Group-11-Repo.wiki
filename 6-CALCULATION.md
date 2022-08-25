@@ -28,7 +28,9 @@ Mass of car = 2*(42.12g+33.696g+168.48g)
 Total Mass  of the Car = Mass of car box + Mass of Robotic arm + Dead wieght
                       = 488.592+300+300
                       = 1088.592g
+
 each motor weight =total mass/2
+
                   =1088.592/2 = 544.296g
  
 Torque = Fr(fos)
