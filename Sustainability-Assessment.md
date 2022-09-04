@@ -1,0 +1,7 @@
+LED Bulb It uses 12 watts of power in 5 hours. Total usage in a day = 125 =60wh =0.060Kwh. Yearly usage =0.060365 =21.9Kwh. Yearly money spent =21.94 =87.6 rupees. Yearly Carbon foot print =21.90.82 =17.958 Kg of CO2. Transportation Total distance travelled in a day =07Km. Yearly distance travelled in a year =07365=2555Km. Mileage of bike =60Km/L. Fuel consumed in a year =2555/60 =42.583Litres. Annual cost =42.583100 =4258.3 rupees. Yearly carbon foot print =42.583*2.2325=95.06 Kg of CO2.
+
+As in our hostel 4 tube lights are used i.e. 100w incandescent tube light Total usage= 10045 =2kwh Yearly usage= 2365 = 730kwh Cost = 4rs Yearly cost=7304= 2920rs Therefore, Emission factor= 0.82kg of Co2 Yearly carbon footprint= 730*0.82 = 598.6kg of Co2
+
+Now daily we use 2 hrs of geyser of 1000w Total usage= 10002 =2kwh Yearly usage= 2kwh365 = 730kwh Cost = 4rs Yearly cost= 7304= 2920rs Therefore, Emission factor=0.82kg of Co2 Yearly carbon foot print= 7300.82 =598.6kg of Co2
+
+For charging laptop and mobile, 100w and mobile charge 30w both used for 12 hrs Total usage= 301+10001 = 0.13kwh Yearly charge= 0.13365 = 47.45kwh Cost = 4.5 Yearly cost= 47.454.5 = 213.52kg Emission factor= 0.82kg of Co2 = 0.82*47.45 = 38.909kg of Co2 Total yearly cost= 3162.72 Total carbon footprint=1236.109
