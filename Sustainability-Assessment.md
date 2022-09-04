@@ -1,7 +1,66 @@
-LED Bulb It uses 12 watts of power in 5 hours. Total usage in a day = 125 =60wh =0.060Kwh. Yearly usage =0.060365 =21.9Kwh. Yearly money spent =21.94 =87.6 rupees. Yearly Carbon foot print =21.90.82 =17.958 Kg of CO2. Transportation Total distance travelled in a day =07Km. Yearly distance travelled in a year =07365=2555Km. Mileage of bike =60Km/L. Fuel consumed in a year =2555/60 =42.583Litres. Annual cost =42.583100 =4258.3 rupees. Yearly carbon foot print =42.583*2.2325=95.06 Kg of CO2.
+150W for 3 hours
 
-As in our hostel 4 tube lights are used i.e. 100w incandescent tube light Total usage= 10045 =2kwh Yearly usage= 2365 = 730kwh Cost = 4rs Yearly cost=7304= 2920rs Therefore, Emission factor= 0.82kg of Co2 Yearly carbon footprint= 730*0.82 = 598.6kg of Co2
+Total usage in a day= 150x3 = 450wh = 0.45kwh
 
-Now daily we use 2 hrs of geyser of 1000w Total usage= 10002 =2kwh Yearly usage= 2kwh365 = 730kwh Cost = 4rs Yearly cost= 7304= 2920rs Therefore, Emission factor=0.82kg of Co2 Yearly carbon foot print= 7300.82 =598.6kg of Co2
+Yearly usage = 0.45x365 = 164.25kwh
 
-For charging laptop and mobile, 100w and mobile charge 30w both used for 12 hrs Total usage= 301+10001 = 0.13kwh Yearly charge= 0.13365 = 47.45kwh Cost = 4.5 Yearly cost= 47.454.5 = 213.52kg Emission factor= 0.82kg of Co2 = 0.82*47.45 = 38.909kg of Co2 Total yearly cost= 3162.72 Total carbon footprint=1236.109
+Yearly money spent = 164.25x4 = 657 rupees
+
+Yearly carbon footprint= 164.25x0.82= 134.685 kg of CO2
+
+LED bulb
+12W for 4 hours
+
+Total usage in a day= 12x4=48wh =0.048Kw
+
+Yearly usage = 0.048x365= 17.52 Kwh
+
+Yearly carbon footprint= 17.52x0.82= 14.36kg of CO2
+
+Transportation
+No. of Km travellor in a dayNo= 8km
+
+Mileage of bike= 78km/L
+
+Fuel= 2920/78= 37.43
+
+Petrol cost= 100Rs/L Cost= 37.43x100=3743
+
+CO2 emitter= 37.43x2.2325= 84.2015kg of CO2
+
+Laptop
+50W for 3 hours
+
+Total usage in a day= 50x3= 150Kwh
+
+Yearly usage = 0.15x305= 54.75Kwh
+
+Yearly money spent = 54.75x4= 219 rupees
+
+Yearly carbon footprint= 54.75x0.82=44.89 Kg of CO2
+
+Smartphones
+3W for 4 hours
+
+Total usage in a day= 3x4= 12wh= 0.012 Kwh
+
+Yearly usage = 0.036x36x365= 13.14 Kwh
+
+Yearly money spent = 13.14x0.82= 52.56 rupees
+
+Yearly carbon footprint=13.14x0.82= 10.774 Kg of CO2
+
+Cooking
+
+Pressure cooker
+Time taken= 25 min
+
+Time taken in hours= 0.42 hours
+
+Yearly time taken = 0.42x365= 15.3 hours
+
+Yearly LPG= consumption in kg= 26.292 kg
+
+Yearly money spent= Rs 19436(26.92 x Rs 722)
+
+Yearly carbon footprint= 26.92x2.9= 78.068 Kg of CO2
