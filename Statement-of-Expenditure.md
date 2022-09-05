@@ -8,4 +8,4 @@
 |5|DC motors|2|314|
 |6|Jumper wires|1|150|									
 |7|Aurduino UNO|1|800|		
-                                            
+||Total||2116|                    
